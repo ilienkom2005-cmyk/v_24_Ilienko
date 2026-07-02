@@ -17,7 +17,7 @@
     <string name="switch_low_rise">Отображать малоэтажные строения</string>
     <string name="switch_modern">Отображать современные высотки</string>
     <string name="switch_brick">Отображать кирпичные строения</string>
-    <string name="btn_apply_settings">Сбросить настройки</string>
+    <string name="btn_reset_settings">Сбросить настройки</string>
 
     <string name="toast_selected">Выбрано отображение кирпичных строений</string>
 </resources>

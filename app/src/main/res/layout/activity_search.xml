@@ -5,6 +5,86 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/bg_color"
     tools:context=".Search">
+
+<androidx.appcompat.widget.Toolbar
+android:id="@+id/toolbar"
+android:layout_width="0dp"
+android:layout_height="?attr/actionBarSize"
+android:background="@color/bg_color"
+app:title="Поиск"
+app:titleTextColor="@color/black"
+app:titleTextAppearance="@style/TextAppearance.AppCompat.Large"
+app:navigationIcon="@drawable/ArrowBack"
+    app:navigationContentDescription="Назад"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/linearLayoutFilters"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_low_rise"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="@string/switch_low_rise"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            app:thumbTint="@color/contrast_color"
+            app:trackTint="#575757" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_modern"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="@string/switch_modern"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            app:thumbTint="@color/contrast_color"
+            app:trackTint="#575757" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_brick"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:text="@string/switch_brick"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            app:thumbTint="@color/contrast_color"
+            app:trackTint="#575757FF" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_reset_settings"
+        android:layout_width="350dp"
+        android:layout_height="53dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="24dp"
+        android:backgroundTint="@color/contrast_color"
+        android:text="@string/btn_reset_settings"
+        android:textAllCaps="false"
+        android:textColor="@color/bg_color"
+        app:cornerRadius="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.81"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/linearLayoutFilters"
+        app:layout_constraintVertical_bias="0.918" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

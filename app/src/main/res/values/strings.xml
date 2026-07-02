@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Ilienko_v_24</string>
+    <string name="login_hint_username">Имя пользователя</string>
+    <string name="login_hint_password">Пароль</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="btn_login">Авторизоваться</string>
+
+    <string name="greeting_prefix">Привет, </string>
+    <string name="desc_safe_homes">Безопасные жилые кварталы,\nпрофессиональная охрана</string>
+    <string name="date_info">22 декабря, в 11:30</string>
+    <string name="desc_homes_all">Жилье на любой вкус и достаток</string>
+    <string name="nav_button_1">Выйти</string>
+    <string name="nav_button_2">Онлайн</string>
+    <string name="nav_button_3">Звонок</string>
+
+    <string name="search_title">Поиск</string>
+    <string name="switch_low_rise">Отображать малоэтажные строения</string>
+    <string name="switch_modern">Отображать современные высотки</string>
+    <string name="switch_brick">Отображать кирпичные строения</string>
+    <string name="btn_apply_settings">Сбросить настройки</string>
+
+    <string name="toast_selected">Выбрано отображение кирпичных строений</string>
+</resources>
